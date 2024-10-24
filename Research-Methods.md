@@ -1,1 +1,1 @@
-You will find here all the research methods we used, including interviews, research.
+You will find here some of our research that we found useful for our problem statement.
