@@ -2,7 +2,7 @@ Welcome to our wiki! We are T-E-A-M!
 
 Our project is the following: 
 
-**Create a mobile Apps for Reporting: An app that allows users to report live incidents, such as robberies, fights, or other emergencies, could significantly enhance community safety and response times.**
+**Create a mobile Apps for Reporting: An app that allows users to report live incidents, such as robberies, fights, or other emergencies. This could significantly enhance community safety and response times.**
 
 Firstly, you will find there our Team Canvas: 
 
