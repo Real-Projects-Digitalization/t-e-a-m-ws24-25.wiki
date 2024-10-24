@@ -1,1 +1,1 @@
-These interviews offer insights from their experiences, challenges regarding safety in public area. Each conversation provides a closer look at their journeys. We have interviewed 5 people.
+These interviews offer insights from their experiences, challenges regarding safety in public area. Each conversation provides a closer look at their journeys. We have interviewed 6 people.
