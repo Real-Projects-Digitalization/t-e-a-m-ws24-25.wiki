@@ -15,7 +15,7 @@
 **3. Relationships between the components**
 * Users reports incidents via the incident reporting module.
 * The report is sent on the notification system which sent alerts to other nearby users and authorities.
-* Other users interact with the crowdsourced validation system to confirme or deny the legitimacy of the report.
+* Other users interact with the crowdsourced validation system to confirm or deny the legitimacy of the report.
 * Verified reports are escalated through the emergency response module to authority.
 * The interactive map interface analyses data to display the locations of incidents and high-risk areas.
 
