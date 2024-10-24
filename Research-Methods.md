@@ -1,6 +1,7 @@
 Research 
 
 Why is it sensible to develop an app? 
+
 Because a lot of people are using a smartphone. Therefore an app could be used for a wide range of applications. 
 
 Here for example is the smartphone use in Germany over the years : 
