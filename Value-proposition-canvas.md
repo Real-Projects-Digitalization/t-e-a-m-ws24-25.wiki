@@ -23,6 +23,7 @@ Customer jobs
 * Community Trust and Engagement: Users gain a sense of community by actively contributing to public safety.
 
 **Value Map**
+
 Products & services
 
 * Incident Reporting Mobile App: A mobile app designed to enable users to report incidents instantly.
