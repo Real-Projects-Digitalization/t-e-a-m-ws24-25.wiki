@@ -20,3 +20,7 @@
 * The interactive map interface analyses data to display the locations of incidents and high-risk areas.
 
 **4. Systems map**
+
+<img width="1093" alt="Systems Mapping" src="https://github.com/user-attachments/assets/3b59bc1f-206a-46e8-a853-d9d80b928a74">
+
+
