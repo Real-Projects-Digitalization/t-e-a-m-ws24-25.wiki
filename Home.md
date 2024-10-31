@@ -4,6 +4,8 @@ Our project is the following:
 
 **Create a mobile Apps for Reporting: An app that allows users to report live incidents, such as robberies, fights, or other emergencies. This could significantly enhance community safety and response times.**
 
+In today's fast-paced world, public safety is a top priority. A mobile app that allows users to report live incidents—such as robberies, fights, or other emergencies—could be a powerful tool to enhance community safety and streamline emergency response times. By providing real-time updates directly from witnesses on the scene, the app would help authorities respond more quickly and efficiently, ultimately creating a safer, more connected community.
+
 Firstly, you will find there our Team Canvas: 
 
 
