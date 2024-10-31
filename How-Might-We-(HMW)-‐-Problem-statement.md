@@ -35,4 +35,6 @@ Subject: For app users sharing sensitive information
 Outcome: A secure platform where users feel their data is protected
 HMW Question: HMW safeguard users’ personal data to build trust and ensure privacy while they report and receive incident alerts?
 
+**Problem statement**
+
 Based on those 6 HMW, we came out with this question: How might we create a secure, user-friendly platform that provides reliable, real-time incident reporting, fosters collaboration with local authorities, and ensures privacy to improve safety and awareness for urban residents, especially in high-risk areas?
