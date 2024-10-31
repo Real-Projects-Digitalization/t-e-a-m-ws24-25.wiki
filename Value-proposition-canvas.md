@@ -47,6 +47,7 @@ Products & services
 * User-Friendly Interface: An intuitive design ensures the app is accessible to people of all ages and tech skill levels.
 
 
+[VP-Canvas.pdf](https://github.com/user-attachments/files/17586569/VP-Canvas.pdf)
 
 
 
