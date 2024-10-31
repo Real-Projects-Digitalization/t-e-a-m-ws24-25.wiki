@@ -1,3 +1,9 @@
+
+
+
+<img width="1045" alt="VPC" src="https://github.com/user-attachments/assets/0fb229b4-dc89-4d68-929e-edecce754067">
+
+
 **Customer profile**
 
 Customer jobs
@@ -45,11 +51,6 @@ Products & services
 * Increased Community Engagement: By giving people a voice, users feel more connected and responsible for their community’s safety.
 * Improved Public Safety: Faster reporting and alerting contribute to quicker responses, which can help prevent escalation and save lives.
 * User-Friendly Interface: An intuitive design ensures the app is accessible to people of all ages and tech skill levels.
-
-
-
-
-<img width="1045" alt="VPC" src="https://github.com/user-attachments/assets/0fb229b4-dc89-4d68-929e-edecce754067">
 
 
 
