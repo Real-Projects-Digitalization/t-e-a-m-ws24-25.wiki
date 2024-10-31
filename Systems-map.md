@@ -10,7 +10,6 @@
 * Interactive map interface: visual tool to display ongoing incidents and high-risk areas
 * Emergency response module: escalates severe incidents to authorities
 * Competitors : No competitors known, only disasters app such as weather emergency, floods, crises.
-* Collaborators: 
 
 **3. Relationships between the components**
 * Users reports incidents via the incident reporting module.
