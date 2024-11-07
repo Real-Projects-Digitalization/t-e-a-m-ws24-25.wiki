@@ -11,7 +11,9 @@ Here is the 5x WHY of our problem:
 5.	Why do funding and resource limitations affect the coverage of public areas?
 - Public safety budgets must balance multiple priorities, including infrastructure maintenance and social services, making it challenging to allocate sufficient funds for comprehensive surveillance and security measures.
 
-REVISED VERSION:  
+We had a meeting with a coach and we have to do a new version because we were focused on the solution rather than the problem.
+
+Here is the REVISED VERSION:  
 
 1. Why is there a lack of security in public areas?
 - Because there are insufficient security personnel assigned to these areas.
