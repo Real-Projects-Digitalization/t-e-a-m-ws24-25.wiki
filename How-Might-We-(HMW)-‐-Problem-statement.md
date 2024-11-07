@@ -38,3 +38,8 @@ HMW Question: HMW safeguard users’ personal data to build trust and ensure pri
 **Problem statement**
 
 Based on those 6 HMW, we came out with this question: How might we create a secure, user-friendly platform that provides reliable, real-time incident reporting, fosters collaboration with local authorities, and ensures privacy to improve safety and awareness for urban residents, especially in high-risk areas?
+
+Based on the previous How might we, the coachs mentioned that our idea was too precise with too many components. So we brainstorm once again and we came out with a new How might we. This leaded to a new problem statement, which is the following: 
+
+**How might we help a community to feel safer?**
+
