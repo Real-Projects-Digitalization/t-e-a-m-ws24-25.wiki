@@ -55,15 +55,14 @@ o	If you could improve one thing about the current methods you use to stay infor
 **5. Ideal Solution Features**
 •	Information and Alerts:
 o	What type of information would you find most valuable to have in real-time? (e.g., location-based alerts, notifications about nearby incidents).
-* _No news = good news _
-_It would be useless and stressful to receive notifications of nearby incidents if my child isn't involved_
+* _No news = good news. It would be useless and stressful to receive notifications of nearby incidents if my child isn't involved_
 
 o	How frequently would you want updates or alerts, and in what format would they be easiest to access?
 * _If there were to be a useful alert for the general population, it might be more effective via the telephone._
 
 •	Privacy and Control Preferences:
 o	How concerned are you about privacy when it comes to safety tools for monitoring your child’s location or activity?
-* _I don't control where my kids are, but as long as they're minors I need to know where they are. _
+* _I don't control where my kids are, but as long as they're minors I need to know where they are._
 
 o	What privacy controls would you want to feel comfortable using a safety tool?
 * _?_
