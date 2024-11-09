@@ -5,7 +5,7 @@ Objective: To understand the specific safety concerns parents have for their chi
 •	Background Questions:
 o	Could you tell me a bit about your family? (E.g., number and ages of children, typical daily routines).
 
-* _I have two children, a 14-year-old boy and an 11-year-old girl. On a typical day, my children go to school by bus, come home at noon for lunch. Then they go back to school and come home between 3:45 and 4pm. They eat from 4pm, do homework and go to sports. On the way back, shower, dinner and bed._
+* _I am Linda, I am from Switzerland. I have two children, a 14-year-old boy and an 11-year-old girl. On a typical day, my children go to school by bus, come home at noon for lunch. Then they go back to school and come home between 3:45 and 4pm. They eat from 4pm, do homework and go to sports. On the way back, shower, dinner and bed._
 
 o	What are the main environments where your children spend time outside of home? (e.g., school, sports, parks, or commuting).
 
