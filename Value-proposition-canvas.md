@@ -55,6 +55,8 @@ Products & services
 **A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach.**
 
 New value proposition canvas
+
+
 <img width="515" alt="image" src="https://github.com/user-attachments/assets/64de1de5-5b0a-47f1-bf7e-b44e2125737f">
 
 
