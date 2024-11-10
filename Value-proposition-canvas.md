@@ -53,7 +53,7 @@ Products & services
 * User-Friendly Interface: An intuitive design ensures the app is accessible to people of all ages and tech skill levels.
 
 
-**New value proposition canvas **
+**New value proposition canvas**
 
 1. Customer Profile
 a. Customer Jobs
