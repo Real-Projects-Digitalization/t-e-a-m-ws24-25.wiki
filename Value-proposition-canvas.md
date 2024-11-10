@@ -52,54 +52,45 @@ Products & services
 * Improved Public Safety: Faster reporting and alerting contribute to quicker responses, which can help prevent escalation and save lives.
 * User-Friendly Interface: An intuitive design ensures the app is accessible to people of all ages and tech skill levels.
 
-As for the other canvas, we had to r
+**A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach.**
+
 New value proposition canvas
 
-1. Customer Profile
+**1. Customer Profile**
+
 a. Customer Jobs
+* Monitor children’s safety at school, sports events, and during commutes.
+* Stay informed about any safety incidents that could affect their children.
+* Communicate quickly with children or supervising adults in emergencies.
+* Protect their child’s privacy and ensure that sensitive information (like location data) is secure.
 
-•	Task: List all the tasks, responsibilities, and jobs that parents aim to fulfill regarding their child’s safety.
-•	Examples:
-o	Monitor children’s safety at school, sports events, and during commutes.
-o	Stay informed about any safety incidents that could affect their children.
-o	Communicate quickly with children or supervising adults in emergencies.
-o	Protect their child’s privacy and ensure that sensitive information (like location data) is secure.
 b. Pains
+* Limited or slow access to real-time information about their child’s location and safety.
+* Frustration with current tools (like school apps or neighborhood news) that provide delayed or insufficient safety updates.
 
-•	Task: Identify the pain points or challenges parents face in performing their "jobs" around child safety.
-•	Examples:
-o	Limited or slow access to real-time information about their child’s location and safety.
-o	Frustration with current tools (like school apps or neighborhood news) that provide delayed or insufficient safety updates.
 c. Gains
+* Real-time notifications about incidents, allowing immediate awareness of potential threats.
+* A secure platform with strict privacy controls that allows parents to manage who can access their child’s location data.
+* Comprehensive, proactive updates on safety issues at schools, parks, or sports fields.
+* Peace of mind knowing that they can quickly communicate with their child or supervising adults if needed.
 
-•	Task: Describe what would make parents’ lives easier or more satisfying regarding child safety.
-•	Examples:
-o	Real-time notifications about incidents, allowing immediate awareness of potential threats.
-o	A secure platform with strict privacy controls that allows parents to manage who can access their child’s location data.
-o	Comprehensive, proactive updates on safety issues at schools, parks, or sports fields.
-o	Peace of mind knowing that they can quickly communicate with their child or supervising adults if needed.
- 
-2. Value Proposition
+**2. Value Proposition**
+
 a. Gain Creators
+* Provide real-time, location-based alerts for incidents near the child’s location, reducing response times in emergencies.
+* Enable customizable notifications, so parents receive alerts only from trusted sources (schools, caregivers).
+* Offer options for secure, verified sharing of the child’s location and activity data with authorized individuals only.
 
-•	Task: Define how the solution could help parents achieve their desired gains.
-•	Examples:
-o	Provide real-time, location-based alerts for incidents near the child’s location, reducing response times in emergencies.
-o	Enable customizable notifications, so parents receive alerts only from trusted sources (schools, caregivers).
-o	Offer options for secure, verified sharing of the child’s location and activity data with authorized individuals only.
 b. Pain Relievers
 
-•	Task: Identify how the solution could address parents’ pain points.
-•	Examples:
-o	Develop a platform with robust privacy controls, allowing parents to approve who can access their child’s information.
-o	Provide tools that allow parents to communicate instantly with their child’s school or other caregivers in case of an emergency.
+* Develop a platform with robust privacy controls, allowing parents to approve who can access their child’s information.
+* Provide tools that allow parents to communicate instantly with their child’s school or other caregivers in case of an emergency.
+
 c. Products & Services
 
-•	Task: List the specific features, tools, and services the solution would offer to help parents complete their safety-related tasks.
-•	Examples:
-o	A mobile app with real-time safety alerts and notifications.
-o	Location-tracking features with customizable privacy settings.
-o	Secure communication channels for parents to contact schools or other caregivers quickly.
-o	Incident reporting and neighborhood watch integration to ensure parents have detailed, timely safety information.
+* A mobile app with real-time safety alerts and notifications.
+* Location-tracking features with customizable privacy settings.
+* Secure communication channels for parents to contact schools or other caregivers quickly.
+* Incident reporting and neighborhood watch integration to ensure parents have detailed, timely safety information.
 
 
