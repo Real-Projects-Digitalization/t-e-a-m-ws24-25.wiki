@@ -52,8 +52,8 @@ Products & services
 * Improved Public Safety: Faster reporting and alerting contribute to quicker responses, which can help prevent escalation and save lives.
 * User-Friendly Interface: An intuitive design ensures the app is accessible to people of all ages and tech skill levels.
 
-
-**New value proposition canvas**
+As for the other canvas, we had to r
+New value proposition canvas
 
 1. Customer Profile
 a. Customer Jobs
