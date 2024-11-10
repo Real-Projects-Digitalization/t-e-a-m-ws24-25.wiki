@@ -26,7 +26,7 @@
 
 
 
-**```A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach. ```**
+**A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach.**
 
 **Here is the revised version:** 
 
