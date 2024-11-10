@@ -93,9 +93,10 @@ Could you tell me a bit about your family? (E.g., number and ages of children, t
 
 We are a family with a 15-month-old child who loves being in nature!
 
+What are the main environments where your children spend time outside of home? (e.g., school, sports, parks, or commuting).
+
 Once a week, he spends half a day at daycare and one morning with his grandparents, and the rest of the time with his parents.
 
-What are the main environments where your children spend time outside of home? (e.g., school, sports, parks, or commuting).
 **2. Identifying Safety Concerns**
 General Concerns:
 What are the most common safety concerns you have when your children are away from home?
