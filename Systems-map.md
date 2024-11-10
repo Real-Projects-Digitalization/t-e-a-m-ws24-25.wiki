@@ -22,4 +22,32 @@
 
 <img width="1093" alt="Systems Mapping" src="https://github.com/user-attachments/assets/3b59bc1f-206a-46e8-a853-d9d80b928a74">
 
+A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach. 
 
+Here is the revised version: 
+
+1. Field of study
+Parents worry about their children's safety
+
+2. Identification of the components
+Parents
+Children
+Schools
+Out-of-School Activities (sports clubs, extracurricular activities, trips)
+Commuting Systems
+Communication Tools (school apps, media)
+Privacy Controls
+
+3. Relationships between the components
+Parents ↔ Schools: Communication about safety measures, incidents, updates.
+Parents ↔ Children: Direct communication, teaching safety skills.
+Children ↔ Schools: Reporting incidents, following safety protocols.
+Schools ↔ Communication Tools: Sending updates, alerts, privacy settings.
+Parents ↔ Communication Tools: Receiving updates, setting preferences.
+Children ↔ Out-of-School Activities: Safety during activities, reporting incidents.
+Parents ↔ Out-of-School Activities: Communication about safety, updates on incidents.
+Children ↔ Commuting Systems: Safety during commute, reporting issues.
+Parents ↔ Commuting Systems: Concerns about commuting safety, receiving updates.
+Privacy Controls ↔ Communication Tools: Ensuring data security, setting access levels.
+
+4. System Map 
