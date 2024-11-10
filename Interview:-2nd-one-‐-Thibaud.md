@@ -51,6 +51,7 @@ What aspects of these tools or services do you find frustrating or limiting?
 
 The geolocation.
 
+
 Desired Improvements: If you could improve one thing about the current methods you use to stay informed about your child’s safety, what would it be?
 
 Geolocation.
@@ -80,3 +81,96 @@ A way to monitor what’s happening in these areas or to have a better geolocati
 Would you be open to testing or giving feedback on safety solutions designed to meet parents’ needs?
 
 Yes.
+
+-----------------------------------------------------------------------
+**Jade**
+Objective: To understand the specific safety concerns parents have for their children in public spaces, schools, and community areas, and to gather insights into their needs and pain points around ensuring their children’s safety.
+
+**1. Opening and Background**
+Introduction: Briefly explain the purpose of the interview (e.g., "We’re interested in learning about the safety concerns parents have for their children in different environments to explore how these needs might be better supported.").
+Background Questions:
+Could you tell me a bit about your family? (E.g., number and ages of children, typical daily routines).
+
+We are a family with a 15-month-old child who loves being in nature!
+
+Once a week, he spends half a day at daycare and one morning with his grandparents, and the rest of the time with his parents.
+
+What are the main environments where your children spend time outside of home? (e.g., school, sports, parks, or commuting).
+**2. Identifying Safety Concerns**
+General Concerns:
+What are the most common safety concerns you have when your children are away from home?
+
+Traffic!
+
+Are there specific times of day, locations, or activities where you feel these concerns more strongly?
+
+In the city.
+
+Recent Experiences:
+Can you describe a recent incident or situation where you felt concerned for your child’s safety? What specifically made you feel uneasy?
+
+Avoiding a car accident—I felt anger and fear.
+
+**3. Exploring Pain Points and Challenges**
+Challenges in Staying Informed:
+How do you currently learn about safety issues or concerns in the areas where your children spend time? (e.g., school newsletters, neighborhood apps, word of mouth).
+
+By email or from the daycare.
+
+Do you feel you have enough information about the safety of these areas? If not, what information do you feel is missing?
+
+yes, yes.
+
+Communication Challenges:
+Do you face any challenges in keeping in touch with your children or supervising adults when they’re away? (E.g., limited contact methods, lack of real-time updates).
+
+Not particularly.
+
+How would you feel about receiving real-time updates about safety incidents in these areas?
+
+No.
+
+**4. Evaluating Current Safety Solutions**
+Existing Tools or Practices:
+Are there any tools, apps, or practices you currently use to help monitor your child’s safety? How effective do you find these?
+
+No, he's still too young to be left alone, but when he is older, definitely.
+
+Are there aspects of these tools or services that you find frustrating or limited?
+
+No I don't, since I don't use them.
+
+Desired Improvements:
+If you could improve one thing about the current methods you use to stay informed about your child’s safety, what would it be?
+
+None
+
+**5. Ideal Solution Features**
+Information and Alerts:
+What type of information would you find most valuable to have in real-time? (e.g., location-based alerts, notifications about nearby incidents).
+
+Nothing specific, we are already stressed enough.
+
+How frequently would you want updates or alerts, and in what format would they be easiest to access?
+
+None.
+
+Privacy and Control Preferences:
+How concerned are you about privacy when it comes to safety tools for monitoring your child’s location or activity?
+
+For now, I do not feel very concerned about the privacy because he is always with me or family, and we do not have to track him or something.
+
+What privacy controls would you want to feel comfortable using a safety tool?
+
+I try not to show my baby on social media.
+
+**6. Wrapping Up**
+Final Thoughts:
+Is there anything else that you feel would help you feel more secure about your child’s safety in public spaces?
+
+For now, my main aspects would be more areas with fewer cars or lower speed limits. But in the future, I would appreciate a tool or something to follow my son's moves.
+
+Would you be open to testing or providing feedback on safety solutions tailored to parental needs?
+
+Yes.
+
