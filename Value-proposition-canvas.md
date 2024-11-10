@@ -57,7 +57,9 @@ Products & services
 New value proposition canvas
 
 
-<img width="515" alt="image" src="https://github.com/user-attachments/assets/64de1de5-5b0a-47f1-bf7e-b44e2125737f">
+
+<img width="528" alt="image" src="https://github.com/user-attachments/assets/e6ba01b5-388e-4f55-9346-568c59daa30d">
+
 
 
 **1. Customer Profile**
