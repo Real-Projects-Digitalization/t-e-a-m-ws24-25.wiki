@@ -56,3 +56,6 @@ Here is the revised version:
 *- Privacy Controls ↔ Communication Tools: Ensuring data security, setting access levels.
 
 **4. System Map**
+
+
+<img width="569" alt="Systems Mapping new" src="https://github.com/user-attachments/assets/b4304078-cb3c-4f97-8ed4-4d1fa4ad72fc">
