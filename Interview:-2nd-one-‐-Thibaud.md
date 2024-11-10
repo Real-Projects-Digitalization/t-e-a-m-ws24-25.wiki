@@ -6,11 +6,11 @@ Introduction: Briefly explain the purpose of the interview (e.g., “We would li
 
 Contextual Questions: Can you tell me a little about your family? (For example: number and age of children, typical daily routines).
 
-2 children, Liv, 7 years old, and Romy, 3 years old. Wake up, breakfast, get dressed, and head to school. Playtime, outings with the youngest, and picking up the eldest from school, then come home for dinner. Back to school. Nap for the youngest, pick up the eldest from school, playtime, outings. Homework, supper, showers, TV time, reading, bedtime.
+2 children, Liv, 7 years old, and Romy, 3 years old. Wake up, breakfast, get dressed, and head to school. Playtime, outings with the youngest, and picking up the eldest from school, then come home for lunch. Back to school. Nap for the youngest, pick up the eldest from school, playtime, outings. Homework, diner, showers, TV time, reading, bedtime.
 
 What are the main places where your children spend time outside the home? (school, sports activities, parks, commutes).
 
-Parks, school, daycare, dance.
+Parks, school, daycare, extra activities; such as dance.
 
 **2. Identifying Safety Concerns**
 General Concerns: What are the most common concerns you have when your children are outside the home?
@@ -70,12 +70,12 @@ Only allowing people who care for our children to have access.
 
 What privacy controls would help you feel comfortable using a security tool?
 
-Requesting permission from parents for who can access the information (grandparents, friends, close family).
+Requesting permission from parents for whom can access the information (grandparents, friends, close family).
 
 **6. Conclusion**
 Final Thoughts: Is there anything else that would help you feel more at ease about your child’s safety in public spaces?
 
-A way to monitor what’s happening in these areas.
+A way to monitor what’s happening in these areas or to have a better geolocation to at least follow her moves.
 
 Would you be open to testing or giving feedback on safety solutions designed to meet parents’ needs?
 
