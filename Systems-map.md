@@ -28,7 +28,7 @@
 
 **```A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach. ```**
 
-Here is the revised version: 
+**Here is the revised version:** 
 
 **1. Field of study**
 
