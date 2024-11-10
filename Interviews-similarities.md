@@ -6,9 +6,10 @@ _**Similarities Across All Six Interviews:**_
 **Desire for Real-time Information:**
 
 * The need for real-time updates and immediate communication in case of safety incidents is a recurring theme. Parents want to be informed instantly about their child’s safety, especially during school activities, sports practices, and trips.
-Privacy Concerns:
 
-Privacy is a significant concern. Most parents want their child’s location and activities to be shared only with trusted adults and with strict privacy controls to avoid unauthorized access.
+**Privacy Concerns:**
+
+* Privacy is a significant concern. Most parents want their child’s location and activities to be shared only with trusted adults and with strict privacy controls to avoid unauthorized access.
 
 **Challenges in Staying Informed:**
 
