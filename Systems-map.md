@@ -22,7 +22,9 @@
 
 <img width="1093" alt="Systems Mapping" src="https://github.com/user-attachments/assets/3b59bc1f-206a-46e8-a853-d9d80b928a74">
 
-A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach. 
+
+
+**```A discussion with a coach revealed that our approach was more solution-oriented than problem-focused. Consequently, we initiated a fresh approach. ```**
 
 Here is the revised version: 
 
