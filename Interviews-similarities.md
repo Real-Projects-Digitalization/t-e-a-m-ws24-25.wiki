@@ -1,4 +1,4 @@
-_**Similarities Across All Six Interviews:**_
+_**Similarities Across All Interviews:**_
 **Concerns About General Safety:**
 
 * Parents share similar concerns about safety at school, during sports, while commuting, and trips with class. Many have specific fears of incidents at school, bullying, or violent acts that could occur unexpectedly.
