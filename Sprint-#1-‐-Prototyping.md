@@ -53,12 +53,13 @@ General App Layout
 
 5. Settings Screen
 * Privacy Options:
-* * Toggle for location sharing.
 * * Manage geofencing zones.
-* Child’s Device Status:
+* Connected devices:
+* * Connect a device
 * * Battery level indicator for GPS watch.
 * Notification Preferences:
 * * Customize alert types and frequency.
+* Languages
 
 **Design Tip**: Group related settings under collapsible sections for a clean layout.
 
