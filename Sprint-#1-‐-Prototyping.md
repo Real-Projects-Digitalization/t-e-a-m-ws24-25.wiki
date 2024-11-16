@@ -11,8 +11,8 @@ General App Layout
 Core Screens to Create
 1. Home Screen (Dashboard)
 * Overview Card:
-* * Child’s current location (e.g., "At School") with time-stamped update.
-* * Attendance status (e.g., "Marked Present at 8:45 AM").
+* Child’s current location (e.g., "At School") with time-stamped update.
+* Attendance status (e.g., "Marked Present at 8:45 AM").
 * Recent Alerts:
 > "Incident reported by Coach: Minor injury during soccer practice."
 * Quick Access Buttons:
