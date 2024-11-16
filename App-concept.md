@@ -42,11 +42,6 @@ This feature focuses on creating a secure platform for direct communication and 
 * If an incident occurs (e.g., a child feels unwell, there’s an emergency drill), teachers or coaches can send immediate alerts to parents.
 * Parents receive notifications directly on their phones, giving them the option to reply or call if needed.
 
-**Calendar and Scheduling:**
-
-* Activity schedules can be shared within the app, showing planned events, practices, or field trips.
-* Parents can receive notifications about changes to routines, such as a sports practice cancellation or a change in pick-up times.
-
 App Structure and User Journey
 
 **Here’s how a typical user experience might look:**
