@@ -1,5 +1,7 @@
 The Business Model Canvas for SafeCircle outlines a comprehensive framework for delivering a secure, real-time communication and geolocation tracking solution for parents, schools, and caregivers, ensuring peace of mind, enhanced child safety, and seamless communication while maintaining robust privacy controls.
 
+**Business model canvas**
+
 **1. Key partners**
 * School and educational instituions: provide direct access to teachers for attendance and alerts.
 * Sports teams and Activities: collaborate to track attendance and share updates with parents.
@@ -39,4 +41,7 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 * Partnerships: Costs of onboarding schools, GPS manufacturers, and advocacy groups.
 * Marketing Costs: Advertising SafeCircle to parents and institutions.
 
+
+
+**Market size estimation - using the TAM SAM SOM Method**
 
