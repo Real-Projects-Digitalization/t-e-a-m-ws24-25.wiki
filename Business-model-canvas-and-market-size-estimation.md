@@ -34,6 +34,7 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **8. Revenue streams**
 * Schools and organisations: licensing fees for using SafeCircle in a school-wide or organisation-wide capacity.
+* Parents: Subscription model (monthly or annual plans).
 
 **9. Cost structure**
 * Technology Costs: App development, real-time location servers, encryption software, and messaging APIs.
