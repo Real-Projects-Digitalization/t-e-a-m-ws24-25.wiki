@@ -1,4 +1,5 @@
-SafeCircle
+**SafeCircle**
+
 **Goal:**
 SafeCircle is designed to provide parents with both real-time geolocation tracking and a secure, direct communication channel with teachers, coaches, and other caregivers. By connecting to a child’s GPS-enabled watch and integrating with schools and activity programs, the app delivers peace of mind and simplifies critical communication.
 
