@@ -13,7 +13,7 @@ This feature addresses the need for parents to have continuous knowledge of thei
 * Parents receive notifications when the child arrives at or leaves specific zones (e.g., school, sports field).
 * Geofencing options enable alerts if the child leaves designated safe zones unexpectedly.
 
-Privacy Controls:
+**Privacy Controls:**
 
 * Location data is only accessible to authorized users (e.g., parents or trusted family members).
 * Parents can customize settings to pause or restrict tracking during times when updates aren’t necessary, ensuring the child’s right to privacy.
