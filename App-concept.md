@@ -10,18 +10,12 @@ This feature addresses the need for parents to have continuous knowledge of thei
 **Geolocation Tracking:**
 
 * The app connects to the child’s GPS-enabled watch, allowing parents to view their real-time location on a map.
-* Parents receive notifications when the child arrives at or leaves specific zones (e.g., school, sports field).
 * Geofencing options enable alerts if the child leaves designated safe zones unexpectedly.
 
 **Privacy Controls:**
 
 * Location data is only accessible to authorized users (e.g., parents or trusted family members).
 * Parents can customize settings to pause or restrict tracking during times when updates aren’t necessary, ensuring the child’s right to privacy.
-
-**Battery and Connectivity Monitoring:**
-
-* The app can monitor the watch’s battery level, notifying parents if it’s running low.
-* Connectivity alerts inform parents if the GPS connection is lost, reducing worry over unexpected signal disruptions.
 
 **Aspect 2: Real-Time, Location-Based Communication and Attendance Tracking**
 
@@ -41,7 +35,7 @@ This feature focuses on creating a secure platform for direct communication and 
 **Incident Reporting and Alerts:**
 
 * If an incident occurs (e.g., a child feels unwell, there’s an emergency drill), teachers or coaches can send immediate alerts to parents.
-* Parents receive notifications directly on their phones, giving them the option to reply or call if needed.
+* Parents receive notifications directly on their phones, giving them the option to reply.
 
 App Structure and User Journey
 
