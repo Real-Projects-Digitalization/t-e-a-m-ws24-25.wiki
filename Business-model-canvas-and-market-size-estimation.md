@@ -3,7 +3,7 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 **Business model canvas**
 
 **1. Key partners**
-* School and educational instituions: provide direct access to teachers for attendance and alerts.
+* Teachers: provide direct access to teachers for attendance and alerts.
 * Sports teams and Activities: collaborate to track attendance and share updates with parents.
 * Technology partners: Cloud service providers and encryption service providers for secure data management.
 
@@ -12,11 +12,9 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **3. Value proposition**
 * For parents: Peace of mind through real-time geolocation tracking, secure messaging, and instant updates about their child’s safety.
-* For Schools and Caregivers: Simplified communication with parents, improved attendance tracking, and a professional alternative to personal messaging apps.
-* For Kids: Respect for their privacy with customisable geolocalisation tracking controls.
+* For Teachers and Caregivers: Simplified communication with parents, improved attendance tracking, and a professional alternative to personal messaging apps.
 
 **4. Customer relationships**
-* Schools and coaches: onboarding training session
 * Feedback loops: Collect feedback via app surveys and improve features.
 
 **5. Channels**
@@ -29,17 +27,14 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **7. Key resources**
 * Technology resources: Developers for geolocation and messaging integration, cloud servers for real-time data processing, encryption for privacy protection.
-* Human Resources: Customer success teams for onboarding schools and parents.
 * Partnerships: Agreements with schools and GPS watch manufacturers.
 
 **8. Revenue streams**
-* Schools and organisations: licensing fees for using SafeCircle in a school-wide or organisation-wide capacity.
 * Parents: Subscription model (monthly or annual plans).
 
 **9. Cost structure**
-* Technology Costs: App development, real-time location servers, encryption software, and messaging APIs.
-* Personnel Costs: Developers, marketers, customer success teams, and privacy compliance officers.
-* Partnerships: Costs of onboarding schools, GPS manufacturers, and advocacy groups.
+* Technology Costs: App development, real-time location servers, encryption software.
+* Personnel Costs: Developers, marketers, and privacy compliance officers.
 * Marketing Costs: Advertising SafeCircle to parents and institutions.
 
 
