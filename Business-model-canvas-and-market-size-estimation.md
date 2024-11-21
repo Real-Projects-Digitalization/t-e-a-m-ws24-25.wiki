@@ -90,8 +90,8 @@ Based on that we assume that 50% of households are actively seeking for child sa
 **3. SAM (Serviceable Addressable Market)**
 We assume that 45% of the TAM households are able to afford and willing to pay for SafeCirle.
 
-1.938 million × 45% = 872'100 households
-872'100 households x €60/year = 52.326 million SAM annually
+- 1.938 million × 45% = 872'100 households
+- 872'100 households x €60/year = 52.326 million SAM annually
 
 **4. SOM (Serviceable Obtainable Market)**
 The realistic portion of SAM that SafeCircle can capture in the first year, focusing on early adopters in tech-forward, urban regions in Germany.
