@@ -4,15 +4,15 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **1. Key partners**
 * Teachers: Invited by parents to mark attendance and communicate directly, without access to geolocation data.
-* Parents: The app’s primary users who subscribe to ensure their children’s safety and access advanced features like geolocation tracking.
+* Parents: Invite teachers, coaches, or caregivers to the app.
 * Sports teams and Activities: collaborate to track attendance and share updates with parents.
 * Technology partners: Cloud service providers and encryption service providers for secure data management.
 
 **2. Key activities**
-* Real-Time Geolocation and Alerts: Enable parents to track their child's location.
-* Attendance tracking:Allow teachers, coaches, and caregivers to mark children present or absent directly in the app, with real-time updates sent to parents.
-* Secure communication: Provide a private platform for parents, teachers, and caregivers to exchange messages or share updates about the child.
-* Partner with teachers and coaches: Partner with teachers to streamline attendance tracking and parent communication.
+* Real-time geolocation tracking and notification services
+* Attendance tracking
+* Build and refine messaging, geolcation and role based access.
+* Establish user-friendly onboarding and role-based functionality
 
 **3. Value proposition**
 * For parents: Peace of mind through real-time geolocation tracking, secure messaging, and instant updates about their child’s safety.
@@ -21,22 +21,24 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **4. Customer relationships**
 * Feedback loops: Collect feedback via app surveys and improve features.
-* Trust and Simplicity: Build trust by focusing on user privacy and ensuring only parents can view sensitive information.
+* Parents subscribe for access.
+* Teachers and coaches onboard via parent invitation (free access).
 
 **5. Channels**
-* App Store and Play Store: distribution of the SafeCircle app to parents.
-* School partnerships: collaborate with schools for onboarding parents and institutional use.
+* App Store and Play Store
+* In-app invitation for onboarding teachers, coaches and caregivers.
+* Website and social media for awareness and support.
 
 **6. Customer segments**
-* Primary users: Parents of school-aged children who are willing to pay for child safety and secure communication.
-* Secondary users: Teachers, coaches, and caregivers who need a professional tool to mark attendance and communicate with parents. Their access is limited and free, provided they are invited by parents.
+* Primary users: Primary Users: Parents of school-aged children (ages 5-16).
+* Secondary users: Secondary Users: Teachers, coachers, and caregivers.
 
 **7. Key resources**
 * Technology resources: Developers for geolocation and messaging integration, cloud servers for real-time data processing, encryption for privacy protection.
-* Partnerships: Agreements with schools and GPS watch manufacturers.
+* Partnerships: GPS Watch Manufacturers.
 
 **8. Revenue streams**
-* Parents: Subscription model (monthly or annual plans).
+* Parent Subscription Plan: 60.-/Year 
 
 **9. Cost structure**
 * Technology Costs: App development, real-time location servers, encryption software.
