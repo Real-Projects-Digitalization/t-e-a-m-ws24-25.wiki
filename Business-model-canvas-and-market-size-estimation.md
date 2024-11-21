@@ -52,8 +52,10 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 Target Group
 6–14 years old (6.44 million children): Represents the primary user base SafeCircle aims to serve. (sources, population in 2023 in Germany: https://www.statista.com/statistics/454349/population-by-age-group-germany/)
+
 Birth rate: 1.58 children per household means each household has an average of 1-58 children. (source: https://www.deutschland.de/en/topic/life/how-families-live-in-germany#:~:text=Although%2C%20at%201.5%20children%20per%20woman%2C%20the%20birth,still%20lower%20than%20the%20EU%20average%20of%201.58)
 Therefore:  The total number of households with children = 6.44 million/1.58 = 4.08 million households.
+
 Revenue Model: Parents pay €60/year (€5/month) for a subscription to the app.
 
 **1. TAM (Total Addressable Market)**
