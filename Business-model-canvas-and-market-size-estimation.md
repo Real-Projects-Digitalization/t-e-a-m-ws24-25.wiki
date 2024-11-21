@@ -1,4 +1,3 @@
-![](https://github.com/Real-Projects-Digitalization/t-e-a-m-ws24-25/blob/main/Business%20Model%20Canvas.pdf)
 The Business Model Canvas for SafeCircle outlines a comprehensive framework for delivering a secure, real-time communication and geolocation tracking solution for parents, schools, and caregivers, ensuring peace of mind, enhanced child safety, and seamless communication while maintaining robust privacy controls.
 
 **Business model canvas**
@@ -46,6 +45,7 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 * Personnel Costs: Developers, marketers, and privacy compliance officers.
 * Marketing Costs: Advertising SafeCircle to parents and institutions.
 
+![image](https://github.com/user-attachments/assets/55e5aa94-e821-432c-97f5-51763479febc)
 
 
 **Market size estimation - using the TAM SAM SOM Method**
