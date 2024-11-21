@@ -52,37 +52,50 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 Target Group
 6–14 years old (6.44 million children): Represents the primary user base SafeCircle aims to serve. (sources, population in 2023 in Germany: https://www.statista.com/statistics/454349/population-by-age-group-germany/)
+Birth rate: 1.58 children per household means each household has an average of 1-58 children. Therefore:  The total number of households with children = 6.44 million/1.58 = 4.08 million households.
 Revenue Model: Parents pay €60/year (€5/month) for a subscription to the app.
 
 **1. TAM (Total Addressable Market)**
 Total potential revenue if all parents of children aged 6-14 in Germany subscribed to SafeCircle.
 
-- Total children aged 6-14: 6.44 million.
+- Total households with children = 4.08 million.
 - Subscription fee: €60/year.
 
 
 - Calculation: 
-6.44 million x €60/year = €386.4 million TAM annually.
+4.08 million × €60/year = €244.8 million TAM annually.
 --> this represents the total market size if **every** parent of a child in the 6-14 age group subscribed to SafeCircle.
 
 **2. PAM (Potential Addressable Market)**
-It consists of parents who are tech-savvy and likely to adopt smartphone-based apps. Based on this source, 95% of individual under 49 years old use a smartphone.
+It consists of parents who are tech-savvy and likely to adopt smartphone-based apps. Based on this source, 95% of individual under 49 years old use a smartphone : https://www.bild.de/leben-wissen/digital/smartphone-nutzung-wie-viel-telefonieren-wir-noch-mit-dem-handy-667a7142b693e33a5083dd6a
 
 
 - 95% smartphone penetration among individuals under 49 years old.
 - We than have to adjust the TAM to reflect likely the number of parents familiar with and wiling to adopt tech solutions.
 
 - Calculation: 
-6.44 million × 95% = 6.118 million parents.
-6.118 million × €60/year = €367.08 million PAM annually.
+4.08 million × 95% = 3.876 million households.
+3.876 million × €60/year = €232.56 million PAM annually.
 
 
 **3. SAM (Serviceable Addressable Market)**
 Subset of PAM consisting of parents actively seeking child safety solutions and reachable through targeted marketing.
 
-- We assume that 50% of tech-savvy parents are actively seeking digital safety tools.
+- We assume that 50% of households are actively seeking for child safety tools.
 
 - Calculation: 
-6.118 million × 50% = 3.059 million parents.
-3.059 million × €60/year = €183.54 million SAM annually.
+3.876 million × 50% = 1.938 million parents.
+1.938 million × €60/year = €116.28 million SAM annually.
+
+
+4. SOM (Serviceable Obtainable Market)
+The realistic portion of SAM that SafeCircle can capture in the first year, focusing on early adopters in tech-forward, urban regions in Germany.
+
+- We assume that 5% of SAM households will adopt SafeCircle within the first year.
+- SAM: 1.938 million households.
+- Subscription fee: €60/year.
+
+- Calculation: 
+1.938 million × 5% = 96,900 households.
+96,900 × €60/year = €5.814 million SOM (first year).
 
