@@ -49,3 +49,39 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 
 **Market size estimation - using the TAM SAM SOM Method**
 
+Target Group
+6–14 years old (6.44 million children): Represents the primary user base SafeCircle aims to serve. (sources, population in 2023 in Germany: https://www.statista.com/statistics/454349/population-by-age-group-germany/)
+Revenue Model: Parents pay €60/year (€5/month) for a subscription to the app.
+
+**1. TAM (Total Addressable Market)**
+Total potential revenue if all parents of children aged 6-14 in Germany subscribed to SafeCircle.
+
+- Total children aged 6-14: 6.44 million.
+- Subscription fee: €60/year.
+
+
+- Calculation: 
+6.44 million x €60/year = €386.4 million TAM annually.
+--> this represents the total market size if **every** parent of a child in the 6-14 age group subscribed to SafeCircle.
+
+**2. PAM (Potential Addressable Market)**
+It consists of parents who are tech-savvy and likely to adopt smartphone-based apps. Based on this source, 95% of individual under 49 years old use a smartphone.
+
+
+- 95% smartphone penetration among individuals under 49 years old.
+- We than have to adjust the TAM to reflect likely the number of parents familiar with and wiling to adopt tech solutions.
+
+- Calculation: 
+6.44 million × 95% = 6.118 million parents.
+6.118 million × €60/year = €367.08 million PAM annually.
+
+
+**3. SAM (Serviceable Addressable Market)**
+Subset of PAM consisting of parents actively seeking child safety solutions and reachable through targeted marketing.
+
+- We assume that 50% of tech-savvy parents are actively seeking digital safety tools.
+
+- Calculation: 
+6.118 million × 50% = 3.059 million parents.
+3.059 million × €60/year = €183.54 million SAM annually.
+
