@@ -8,7 +8,10 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 * Technology partners: Cloud service providers and encryption service providers for secure data management.
 
 **2. Key activities**
-* Development and maintenance of the SafeCircle app, including real-time geolocation tracking and secure messaging.
+* Real-Time Geolocation and Alerts: Enable parents to track their child's location.
+* Attendance tracking:Allow teachers, coaches, and caregivers to mark children present or absent directly in the app, with real-time updates sent to parents.
+* Secure communication: Provide a private platform for parents, teachers, and caregivers to exchange messages or share updates about the child.
+* Partner with teachers and coaches: Partner with teachers to streamline attendance tracking and parent communication.
 
 **3. Value proposition**
 * For parents: Peace of mind through real-time geolocation tracking, secure messaging, and instant updates about their child’s safety.
