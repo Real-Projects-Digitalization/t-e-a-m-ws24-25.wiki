@@ -53,12 +53,12 @@ The Business Model Canvas for SafeCircle outlines a comprehensive framework for 
 Target Group
 6–14 years old (6.44 million children): Represents the primary user base SafeCircle aims to serve. (sources, population in 2023 in Germany: https://www.statista.com/statistics/454349/population-by-age-group-germany/)
 
-Birth rate: 1.58 children per household means each household has an average of 1-58 children. (source: https://www.deutschland.de/en/topic/life/how-families-live-in-germany#:~:text=Although%2C%20at%201.5%20children%20per%20woman%2C%20the%20birth,still%20lower%20than%20the%20EU%20average%20of%201.58)
-Therefore:  The total number of households with children = 6.44 million/1.58 = 4.08 million households.
+Birth rate: 1.58 children per household means each household has an average of 1.58 children. (source: https://www.deutschland.de/en/topic/life/how-families-live-in-germany#:~:text=Although%2C%20at%201.5%20children%20per%20woman%2C%20the%20birth,still%20lower%20than%20the%20EU%20average%20of%201.58)
+Therefore:  6.44 million/1.58 = 4.08 million households.
 
 Revenue Model: Parents pay €60/year (€5/month) for a subscription to the app.
 
-**1. TAM (Total Addressable Market)**
+**1. PAM (Potential Addressable Market)**
 Total potential revenue if all parents of children aged 6-14 in Germany subscribed to SafeCircle.
 
 - Total households with children = 4.08 million.
@@ -69,8 +69,8 @@ Total potential revenue if all parents of children aged 6-14 in Germany subscrib
 4.08 million × €60/year = €244.8 million TAM annually.
 --> this represents the total market size if **every** parent of a child in the 6-14 age group subscribed to SafeCircle.
 
-**2. PAM (Potential Addressable Market)**
-It consists of parents who are tech-savvy and likely to adopt smartphone-based apps. Based on this source, 95% of individual under 49 years old use a smartphone : https://www.bild.de/leben-wissen/digital/smartphone-nutzung-wie-viel-telefonieren-wir-noch-mit-dem-handy-667a7142b693e33a5083dd6a
+**2. TAM (Total Addressable Market)**
+It consists of parents who are likely to adopt smartphone-based apps. Based on this source, 95% of individual under 49 years old use a smartphone : https://www.bild.de/leben-wissen/digital/smartphone-nutzung-wie-viel-telefonieren-wir-noch-mit-dem-handy-667a7142b693e33a5083dd6a
 
 
 - 95% smartphone penetration among individuals under 49 years old.
@@ -80,25 +80,27 @@ It consists of parents who are tech-savvy and likely to adopt smartphone-based a
 4.08 million × 95% = 3.876 million households.
 3.876 million × €60/year = €232.56 million PAM annually.
 
-
-**3. SAM (Serviceable Addressable Market)**
-Subset of PAM consisting of parents actively seeking child safety solutions and reachable through targeted marketing.
-
-- We assume that 50% of households are actively seeking for child safety tools.
+Based on that we assume that 50% of households are actively seeking for child safety tools.
 
 - Calculation: 
 3.876 million × 50% = 1.938 million parents.
-1.938 million × €60/year = €116.28 million SAM annually.
+1.938 million × €60/year = €116.28 million PAM annually.
 
+
+**3. SAM (Serviceable Addressable Market)**
+We assume that 45% of the TAM households are able to afford and willing to pay for SafeCirle.
+
+1.938 million × 45% = 872'100 households
+872'100 households x €60/year = 52.326 million SAM annually
 
 **4. SOM (Serviceable Obtainable Market)**
 The realistic portion of SAM that SafeCircle can capture in the first year, focusing on early adopters in tech-forward, urban regions in Germany.
 
 - We assume that 5% of SAM households will adopt SafeCircle within the first year.
-- SAM: 1.938 million households.
+- SAM: 872'100 households.
 - Subscription fee: €60/year.
 
 - Calculation: 
-1.938 million × 5% = 96,900 households.
-96,900 × €60/year = €5.814 million SOM (first year).
+872'100 households × 5% = 43,605 households.
+43,605 households × €60/year = €2,616,300 million SOM (first year).
 
