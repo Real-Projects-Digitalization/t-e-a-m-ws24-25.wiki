@@ -101,7 +101,7 @@ The realistic portion of SAM that SafeCircle can capture in the first year, focu
 - Subscription fee: €60/year.
 
 - Calculation: 
-872'100 households × 5% = 43,605 households.
+872'100 households × 5% = 43'605 households.
 
-  43,605 households × €60/year = €2,616,300 million SOM (first year).
+  43'605 households × €60/year = €2'616'300 SOM (first year).
 
