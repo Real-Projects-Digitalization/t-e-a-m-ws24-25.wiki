@@ -3,7 +3,7 @@ Prototype
 Here is our first prototype:
 https://www.figma.com/proto/7TizTiK6U9CuhCxIiegRTj/Untitled?node-id=0-1&t=FxBv1bGyy9VSAYNK-1
 
-Final App Layout
+**General App Layout**
 
 * Role selection screen: users select their role: Parent or Teacher.
 * Navigation Bar: At the bottom of the app for ease of use.
@@ -12,6 +12,8 @@ Final App Layout
 * Notifications: List of past notifications for attendance, incidents, or updates.
 * Settings: Privacy and account preferences.
 
+Sprint 1
+-
 **Parent Interface**
 
 **1. Real-Time Geolocation (Map Screen)**
@@ -34,7 +36,6 @@ Final App Layout
 
 **4. Settings Screen**
 * Privacy Options
-* Connected devices
 * Notification Preferences
 * Languages
 
@@ -59,3 +60,6 @@ Beside each name:
 * Accent: Green for positive updates and red for critical alerts.
 * Neutral: White and light gray for the background and dividers.
 * Use simple, modern icons for features like location, messages, and notifications.
+
+Sprint 2
+-
