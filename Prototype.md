@@ -14,25 +14,25 @@ Final App Layout
 
 **Parent Interface**
 
-1. Real-Time Geolocation (Map Screen)
+**1. Real-Time Geolocation (Map Screen)**
 * Map View:
 * Show the child’s location on a detailed map.
 * Highlight geofencing zones with labeled areas like "Home," "School," "Soccer Field."
 * Controls:
 * A “Locate” button to center the map on the child’s position.
 
-2. Messages Screen
+**2. Messages Screen**
 * Chats Overview:
 * List of conversations (e.g., “Ms. Smith (Teacher),” “Coach Daniel”).
 
-3. Notifications Screen
+**3. Notifications Screen**
 * Chronological List:
 * Each notification includes a timestamp, brief description.
 * Example: “John marked absent from soccer practice at 5:15 PM.”
 * Filter Options:
 * Tabs for filtering notifications (e.g., All, Attendance, Incidents).
 
-4. Settings Screen
+**4. Settings Screen**
 * Privacy Options
 * Connected devices
 * Notification Preferences
@@ -40,21 +40,22 @@ Final App Layout
 
 **Teacher Interface**
 
-1. Message screen
+**1. Message screen**
 Same as the parent with an additional tool: "Create General Notification" This allows teachers or coaches to send announcements to all connected parents.
-2. Attendance list
+
+**2. Attendance list**
 Displays a list of children’s names associated with the teacher or coach.
 Beside each name:
   - Checkmark (✔): Mark the child as present.
   - Cross (✘): Mark the child as absent.
-3. Settings screen
+
+**3. Settings screen**
 - Privacy options
 - Notifications preferences
 - Language settings
 
-4. Visual Style
-* Color Palette:
-* Primary: Soft blues for trust and security.
+**4. Visual Style**
+* Color Palette: Soft blues for trust and security.
 * Accent: Green for positive updates and red for critical alerts.
 * Neutral: White and light gray for the background and dividers.
 * Use simple, modern icons for features like location, messages, and notifications.
