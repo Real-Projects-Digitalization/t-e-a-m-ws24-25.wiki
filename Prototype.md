@@ -42,7 +42,7 @@ Sprint 1
 **Teacher Interface**
 
 **1. Message screen**
-Same as the parent with an additional tool: "Create General Notification" This allows teachers or coaches to send announcements to all connected parents.
+Same as the parent.
 
 **2. Attendance list**
 Displays a list of children’s names associated with the teacher or coach.
@@ -63,3 +63,12 @@ Beside each name:
 
 Sprint 2
 -
+
+Feedback:
+
+**Parents Interface**
+* Settings: add Connected devices
+
+**Teachers Interface**
+* Message screen:Same as the parent with an additional tool: "Create General Notification" This allows teachers or coaches to send announcements to all connected parents.
+* Message screen: Possibility to create and arrange group to gather children from same class/groups
