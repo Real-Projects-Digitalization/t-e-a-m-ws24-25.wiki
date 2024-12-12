@@ -1,4 +1,4 @@
-**NEW PROJECT – Father Frank Lehmann from Olching, Munich**
+**Father Frank Lehmann from Olching, Munich**
 
 Discovery Interview: Parental Concerns for Child Safety 
 Objective: To understand the specific safety concerns parents have for their children in public spaces, schools, and community areas, and to gather insights into their needs and pain points around ensuring their children’s safety. 
