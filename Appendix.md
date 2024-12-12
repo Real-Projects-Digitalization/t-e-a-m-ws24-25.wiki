@@ -78,10 +78,7 @@ o	Would you be open to testing or providing feedback on safety solutions tailore
 
 * _Yes, to make up my own mind_
 
-
-**2nd interview**
-Discovery Interview: Parental Concerns for Child Safety
-Objective: To understand the specific safety concerns parents have for their children in public spaces, schools, and community areas, and to gather insights into their needs and pain points around ensuring their children’s safety.
+-----------------------------------------------------------------------
 
 **1. Opening and Background**
 •	Background Questions:
@@ -158,6 +155,7 @@ o	Would you be open to testing or providing feedback on safety solutions tailore
 
 * _Yes_
 
+-----------------------------------------------------------------------
 
 **Laura**
 Objective: To understand the specific concerns parents have regarding the safety of their children in different environments (public spaces, schools, neighborhoods) and gather information about their needs and challenges in ensuring their children’s safety.
