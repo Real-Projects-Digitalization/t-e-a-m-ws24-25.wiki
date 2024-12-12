@@ -1,4 +1,3 @@
-Welcome to our wiki! We are T-E-A-M! 
 
 [[1. Problem Statement]]
 
