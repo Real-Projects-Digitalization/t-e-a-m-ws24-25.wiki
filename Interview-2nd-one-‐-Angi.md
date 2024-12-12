@@ -59,13 +59,11 @@ o	What type of information would you find most valuable to have in real-time? (e
 No, I do not need an app where anyone is happening anything, I only want to know if my children happen something. Then I would like to be informed asap, but now it is already like this.
 
 o	How frequently would you want updates or alerts, and in what format would they be easiest to access? 
--
 •	Privacy and Control Preferences: 
 o	How concerned are you about privacy when it comes to safety tools for monitoring your child’s location or activity? 
 I am not really worried and I think these information is not relevant
 
 o	What privacy controls would you want to feel comfortable using a safety tool? 
--
 6. Wrapping Up 
 Final Thoughts: 
 Is there anything else that you feel would help you feel more secure about your child’s safety in public spaces? 
@@ -76,7 +74,7 @@ o	Would you be open to testing or providing feedback on safety solutions tailore
 I think an app like this would only bring panic to the people. Once we had a car accident in front of the school, no one was hurt and they were already panicking in the parents whats app group chats and sending pictures of this car. I think this is too much. 
 
 
-**NEW PROJECT – Majd (25), father of a 5 years’ old girl, Hamburg**
+**Majd (25), father of a 5 years’ old girl, Hamburg**
  
 Discovery Interview: Parental Concerns for Child Safety 
 Objective: To understand the specific safety concerns parents have for their children in public spaces, schools, and community areas, and to gather insights into their needs and pain points around ensuring their children’s safety. 
