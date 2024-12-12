@@ -10,4 +10,5 @@
 [[5. Business model canvas and market size estimation]]
 
 
-![](https://github.com/Real-Projects-Digitalization/t-e-a-m-ws24-25/blob/main/Aktualisiertes%20Canva%20T-E-A-M%20.jpeg)
+
+![](https://github.com/Real-Projects-Digitalization/t-e-a-m-ws24-25/blob/main/Team%20Canva%20.jpeg)
