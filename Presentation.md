@@ -1,2 +1,2 @@
-PowerPoint for the presentation
+Materials for the presentation
 -
